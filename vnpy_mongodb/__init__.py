@@ -21,7 +21,7 @@
 # SOFTWARE.
 
 
-from .mongodb_database import MongodbDatabase as Database
+from .tickx import TickXDatabase as Database
 
 
 __all__ = ["Database"]

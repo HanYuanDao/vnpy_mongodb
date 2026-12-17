@@ -245,7 +245,6 @@ class MongodbDatabase(BaseDatabase):
         """读取K线数据"""
         filter: dict = {
             "symbol": symbol,
-            "exchange": exchange.value,
             "interval": interval.value,
             "datetime": {
                 "$gte": start.astimezone(DB_TZ),
@@ -277,7 +276,6 @@ class MongodbDatabase(BaseDatabase):
         """读取TICK数据"""
         filter: dict = {
             "symbol": symbol,
-            "exchange": exchange.value,
             "datetime": {
                 "$gte": start.astimezone(DB_TZ),
                 "$lte": end.astimezone(DB_TZ)
